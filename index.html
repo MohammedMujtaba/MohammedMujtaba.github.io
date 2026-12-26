@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casefold: Mystery Stories</title>
+<meta name="description" content="Casefold is a collection of murder mysteries you solve yourself. Search the scene, question the suspects, and prove who did it. On Google Play.">
+<meta property="og:title" content="Casefold: Mystery Stories">
+<meta property="og:description" content="Murder mysteries you solve yourself. On Google Play.">
+<meta property="og:image" content="https://mohammedmujtaba.github.io/assets/feature.jpg">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face { font-family: Bebas; src: url(assets/bebas.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Cormorant; src: url(assets/cormorant.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+:root { --paper: #f1e9d8; --ink: #14100c; --board: #1b140f; --string: #b3222e; --amber: #e8a54b; }
+* { box-sizing: border-box; }
+html { background: #0c0a08; }
+body { margin: 0; color: var(--paper); font: 18px/1.6 Georgia, 'Times New Roman', serif;
+  background: radial-gradient(ellipse 90% 60% at 50% 0%, #2b2018 0%, var(--board) 45%, #0c0a08 100%) no-repeat, #0c0a08; }
+a { color: var(--amber); }
+a:focus-visible, .play:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+header { padding: 56px 0 40px; text-align: center; }
+.mark { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 40px #000; }
+h1 { font: 600 clamp(48px, 11vw, 92px)/1 Cormorant, Georgia, serif; letter-spacing: 0.06em; margin: 22px 0 6px; }
+.tag { font: 400 clamp(26px, 5.4vw, 40px)/1.05 Bebas, Impact, sans-serif; letter-spacing: 0.04em; margin: 0; }
+.tag span { color: var(--amber); }
+.play { display: inline-block; margin-top: 30px; padding: 15px 30px 12px; background: var(--paper); color: var(--ink);
+  font: 400 24px/1 Bebas, Impact, sans-serif; letter-spacing: 0.08em; text-decoration: none; }
+.play:hover { background: #fff; }
+.note { margin-top: 12px; font-size: 15px; opacity: 0.7; }
+h2 { font: 400 34px/1.1 Bebas, Impact, sans-serif; letter-spacing: 0.06em; margin: 0 0 10px; }
+section { padding: 34px 0; }
+.intro { max-width: 640px; }
+/* The case board: two files pinned side by side, joined by red string. */
+.board { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; position: relative; margin-top: 10px; }
+.board::before { content: ''; position: absolute; left: 22%; right: 22%; top: 14px; border-top: 2px solid var(--string); transform: rotate(-1.2deg); }
+.file { background: var(--paper); color: var(--ink); padding: 14px 14px 20px; box-shadow: 0 16px 36px #000a; position: relative; }
+.file:nth-child(1) { transform: rotate(-1.4deg); }
+.file:nth-child(2) { transform: rotate(1.1deg); margin-top: 18px; }
+.file::before { content: ''; position: absolute; left: 50%; top: -9px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #e77, #9a1c26 60%, #5c0f16); box-shadow: 0 3px 4px #0009; }
+.file img { display: block; width: 100%; aspect-ratio: 9 / 12; object-fit: cover; object-position: 50% 100%; background: #111; }
+.file h3 { font: 400 28px/1.05 Bebas, Impact, sans-serif; letter-spacing: 0.04em; margin: 14px 0 6px; }
+.file p { margin: 0; font-size: 16.5px; line-height: 1.5; }
+.file small { display: block; margin-top: 8px; font-size: 14px; opacity: 0.7; }
+ul.how { padding-left: 20px; margin: 0; max-width: 640px; }
+ul.how li { margin-bottom: 6px; }
+.feature { display: block; width: 100%; height: auto; margin-top: 8px; box-shadow: 0 16px 40px #000a; }
+footer { padding: 30px 0 60px; font-size: 15px; opacity: 0.75; border-top: 1px solid #ffffff1f; margin-top: 30px; }
+footer a { margin-right: 18px; }
+@media (max-width: 640px) {
+  .board { grid-template-columns: 1fr; gap: 30px; }
+  .board::before { display: none; }
+  .file:nth-child(2) { margin-top: 0; }
+  header { padding-top: 40px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mark" src="assets/icon.png" alt="" width="96" height="96">
+    <h1>Casefold</h1>
+    <p class="tag">Murder mysteries <span>you solve yourself.</span></p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.casefoldgames.app&utm_source=website">Get it on Google Play</a>
+    <p class="note">For Android phones and tablets. Best with headphones.</p>
+  </header>
+
+  <section>
+    <p class="intro">Casefold is a collection of detective stories for your phone. Each one is a full case. You search the scene, question the suspects, and prove who did it. Every clue you need is shown to you, and nobody picks the answer for you.</p>
+  </section>
+
+  <section aria-labelledby="cases">
+    <h2 id="cases">The cases</h2>
+    <div class="board">
+      <article class="file">
+        <img src="assets/shot1.jpg" alt="A replay of the last minutes before a death, with claims to check against the evidence." loading="lazy">
+        <h3>The Drowned Choir</h3>
+        <p>A choir leader is found dead below a lighthouse. Everyone says he jumped. A machine can replay his last minutes, but it only shows what it is told. If someone lies, the replay lies too.</p>
+        <small>8 episodes, about 25 minutes each.</small>
+      </article>
+      <article class="file">
+        <img src="assets/shot2.jpg" alt="A ghost hunter's live stream in night vision, with four cameras and a chat." loading="lazy">
+        <h3>The Grey Lady</h3>
+        <p>A ghost-hunting streamer dies live at 3 am, in front of 12,000 viewers. You were one of them. Was it the Grey Lady of Ashcombe Hall, or someone who wanted everyone to believe in her?</p>
+        <small>6 episodes of horror and mystery.</small>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">How you play</h2>
+    <ul class="how">
+      <li>Search crime scenes and collect clues.</li>
+      <li>Find what doesn't match in the replay or the footage.</li>
+      <li>Show suspects the evidence that breaks their story.</li>
+      <li>Name the killer. Get it wrong, and someone innocent pays.</li>
+    </ul>
+    <img class="feature" src="assets/feature.jpg" alt="Casefold: pinned photographs from two cases, joined with red string." loading="lazy" width="1024" height="500">
+  </section>
+
+  <footer>
+    <p>
+      <a href="https://www.youtube.com/@CasefoldGames">YouTube</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:mujtabamohammed730@gmail.com">Contact</a>
+    </p>
+    <p>Casefold is made by one independent developer, Mohammed Mujtaba. Character voices are made with AI text-to-speech. Google Play is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>
